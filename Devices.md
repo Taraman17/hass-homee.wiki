@@ -1,0 +1,1 @@
+Here we collect information about the various Devices available in homee, to know what device-profile they use and which attributes they have and which properties these have.
