@@ -5,6 +5,7 @@
 ### Type: SIREN = 13
 ```js
 {
+    'instance': 0,
     'minimum': 0,
     'maximum': 1,
     'unit': '',
@@ -22,6 +23,7 @@
 ### Type: FIRMWARE_REVISION = 44
 ```js
 {
+    'instance': 0,
     'minimum': 0,
     'maximum': 0,
     'unit': 'text',
@@ -36,6 +38,7 @@
 ### Type: SOFTWARE_REVISION = 45
 ```js
 {
+    'instance': 0,
     'minimum': 0,
     'maximum': 0,
     'unit': 'text',
@@ -50,6 +53,7 @@
 ### Type: BATTERY_LEVEL = 8
 ```js
 {
+    'instance': 0,
     'minimum': 0,
     'maximum': 100,
     'unit': '%25',
