@@ -1,5 +1,8 @@
 ## Profile: 4027 / SIREN
 
+## Status:
+Complete
+
 ## Attributes:
 
 ### Type: SIREN = 13
