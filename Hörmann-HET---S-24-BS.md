@@ -1,5 +1,8 @@
 ## Profile: 43 / IMPULSE_RELAY
 
+## Status:
+Complete
+
 ## Attributes:
 
 ### Type: IMPULSE = 304
