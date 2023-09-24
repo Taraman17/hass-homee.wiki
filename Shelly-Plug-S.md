@@ -1,5 +1,8 @@
 ## Profile: 13 / METERING_PLUG
 
+## Status:
+Partial
+
 ## Attributes:
 
 ### Type: IP_ADDRESS = 386
