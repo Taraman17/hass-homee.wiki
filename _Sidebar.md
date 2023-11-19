@@ -3,6 +3,7 @@
 * [AEON Labs ZW095 Home Energy Meter Gen5](https://github.com/Taraman17/hacs-homee/wiki/AEON-Labs-ZW095-Home-Energy-Meter-Gen5)
 * [Danfoss RS Raumsensor](https://github.com/Taraman17/hacs-homee/wiki/Danfoss-RS-Raumsensor)
 * [Hörmann HET S 24 BS](https://github.com/Taraman17/hacs-homee/wiki/H%C3%B6rmann-HET---S-24-BS)
+* [Hoppe SecuSignal](https://github.com/Taraman17/hacs-homee/wiki/Hoppe-SecuSignal)
 * [Hue Light](https://github.com/Taraman17/hacs-homee/wiki/Hue-Light)
 * [Ikea Tradfri Plug](https://github.com/Taraman17/hacs-homee/wiki/Ikea-Tradfri-Plug)
 * [Shelly Plug S](https://github.com/Taraman17/hacs-homee/wiki/Shelly-Plug-S)
