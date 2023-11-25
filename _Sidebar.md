@@ -9,4 +9,5 @@
 * [Shelly Plug S](https://github.com/Taraman17/hacs-homee/wiki/Shelly-Plug-S)
 * [Shelly Switch 2.5 Roller‐Shutter](https://github.com/Taraman17/hacs-homee/wiki/Shelly-Switch-2.5-Roller%E2%80%90Shutter)
 * [Technisat Technihome Z1](https://github.com/Taraman17/hacs-homee/wiki/Technisat-Technihome-Z1)
+* [Warema Weather Station Plus](https://github.com/Taraman17/hass-homee/wiki/Warema-Weather-Station-Plus)
 * [Xiaomi Mi Light Detection Sensor YTC4043GL](https://github.com/Taraman17/hacs-homee/wiki/Xiaomi-Mi-Light-Detection-Sensor-YTC4043GL)
