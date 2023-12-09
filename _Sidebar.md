@@ -11,6 +11,7 @@
 * [Shelly Switch 2.5 Roller‐Shutter](https://github.com/Taraman17/hacs-homee/wiki/Shelly-Switch-2.5-Roller%E2%80%90Shutter)
 * [Technisat Technihome Z1](https://github.com/Taraman17/hacs-homee/wiki/Technisat-Technihome-Z1)
 * [Warema Dimmer Smart (1841195)](https://github.com/Taraman17/hass-homee/wiki/WAREMA-Dimmer-Smart-(1841195))
+* [Warema Rohrmotor (1465841)](https://github.com/Taraman17/hass-homee/wiki/Warema-Rohrmotor-(1465841))
 * [Warema Rohrmotor (1858600)](https://github.com/Taraman17/hass-homee/wiki/Warema-Rohrmotor-(1858600))
 * [Warema Weather Station Plus](https://github.com/Taraman17/hass-homee/wiki/Warema-Weather-Station-Plus)
 * [Xiaomi Mi Light Detection Sensor YTC4043GL](https://github.com/Taraman17/hacs-homee/wiki/Xiaomi-Mi-Light-Detection-Sensor-YTC4043GL)
