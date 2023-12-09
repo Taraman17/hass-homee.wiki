@@ -6,3 +6,13 @@
 ```js
 
 ```
+
+### Type: ATTRIBUTE_TEXT = 0
+```js
+
+```
+
+### Type: ATTRIBUTE_TEXT = 0
+```js
+
+```
