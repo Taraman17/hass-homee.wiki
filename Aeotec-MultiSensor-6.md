@@ -1,7 +1,7 @@
 ## Profile:
 4010 / MOTION_DETECTOR_WITH_TEMPERATURE_BRIGHTNESS_AND_HUMIDITY_SENSOR
 
-##Supoort:
+## Support:
 Complete
 
 ## Attributes:
