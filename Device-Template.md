@@ -1,4 +1,8 @@
-## Profile: 0000 / ANY_DEVICE
+## Profile:
+0000 / ANY_DEVICE
+
+## Support:
+No/Partial/Complete
 
 ## Attributes:
 
