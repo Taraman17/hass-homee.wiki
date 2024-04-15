@@ -1,4 +1,8 @@
-## Profile: 2001 / WINDOW_HANDLE
+## Profile:
+2001 / WINDOW_HANDLE
+
+## Support:
+Complete
 
 ## Attributes:
 
