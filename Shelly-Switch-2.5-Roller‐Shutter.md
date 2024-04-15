@@ -1,4 +1,8 @@
-## Profile: 2002 / SHUTTER_POSITION_SWITCH
+## Profile:
+2002 / SHUTTER_POSITION_SWITCH
+
+## Support:
+Partial
 
 ## Attributes:
 
