@@ -151,7 +151,6 @@ Partial
     'step_value': 1.0,
     'editable': 1,
     'type': 261,
-    'based_on': 1,
     'data': '',
     'name': ''
 }
