@@ -1,6 +1,7 @@
-## Profile: 43 / IMPULSE_RELAY
+## Profile:
+43 / IMPULSE_RELAY
 
-## Status:
+## Support:
 Complete
 
 ## Attributes:
