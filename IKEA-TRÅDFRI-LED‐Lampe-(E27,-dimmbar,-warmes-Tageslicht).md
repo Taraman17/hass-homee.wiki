@@ -1,4 +1,8 @@
-## Profile: 1003 / DIMMABLE_COLOR_TEMPERATURE_LIGHT
+## Profile:
+1003 / DIMMABLE_COLOR_TEMPERATURE_LIGHT
+
+## Support:
+Complete
 
 ## Attributes:
 
