@@ -1,4 +1,8 @@
-## Profile: 13 / METERING_PLUG
+## Profile:
+13 / METERING_PLUG
+
+## Support:
+Partial (Overload Alarm Missing)
 
 ## Attributes:
 
