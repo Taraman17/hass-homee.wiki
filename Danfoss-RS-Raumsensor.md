@@ -1,4 +1,8 @@
-## Profile: 3003 / ROOM_THERMOSTAT
+## Profile:
+3003 / ROOM_THERMOSTAT
+
+## Support:
+Complete
 
 ## Attributes:
 
