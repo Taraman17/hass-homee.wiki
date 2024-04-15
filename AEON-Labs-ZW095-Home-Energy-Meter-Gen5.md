@@ -1,4 +1,8 @@
-## Profile: 32 / ENERGY_METER
+## Profile:
+32 / ENERGY_METER
+
+## Support:
+Complete
 
 ## General:
 
