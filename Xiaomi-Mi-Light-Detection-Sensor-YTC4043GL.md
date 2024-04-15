@@ -1,4 +1,8 @@
-## Profile: 1000 / BRIGHTNESS_SENSOR
+## Profile:
+1000 / BRIGHTNESS_SENSOR
+
+## Support:
+Complete
 
 ## Attributes:
 
