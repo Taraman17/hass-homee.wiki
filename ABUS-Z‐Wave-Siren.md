@@ -6,24 +6,6 @@ Complete
 
 ## Attributes:
 
-### Type: SIREN = 13
-```js
-{
-    'instance': 0,
-    'minimum': 0,
-    'maximum': 1,
-    'unit': '',
-    'step_value': 1.0,
-    'editable': 1,
-    'type': 13,
-    'options': {
-        'automations': [],
-        'history': {
-            'stepped': True
-        }
-    }
-}
-```
 ### Type: FIRMWARE_REVISION = 44
 ```js
 {
@@ -51,6 +33,25 @@ Complete
     'type': 45,
     'data': '1.02',
     'name': ''
+}
+```
+
+### Type: SIREN = 13
+```js
+{
+    'instance': 0,
+    'minimum': 0,
+    'maximum': 1,
+    'unit': '',
+    'step_value': 1.0,
+    'editable': 1,
+    'type': 13,
+    'options': {
+        'automations': [],
+        'history': {
+            'stepped': True
+        }
+    }
 }
 ```
 
