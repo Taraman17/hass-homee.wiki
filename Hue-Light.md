@@ -1,4 +1,8 @@
-## Profile: 1002 / DIMMABLE_EXTENDED_COLOR_LIGHT
+## Profile:
+1002 / DIMMABLE_EXTENDED_COLOR_LIGHT
+
+## Support:
+Complete
 
 ## Attributes:
 
