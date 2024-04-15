@@ -1,4 +1,8 @@
-## Profile: 3013 / WEATHER_STATION
+## Profile:
+3013 / WEATHER_STATION
+
+## Support:
+Complete
 
 ## Attributes:
 
