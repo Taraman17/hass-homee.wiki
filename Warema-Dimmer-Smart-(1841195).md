@@ -1,4 +1,8 @@
-## Profile: 15 / DIMMABLE_SWITCH
+## Profile:
+15 / DIMMABLE_SWITCH
+
+## Support:
+Partial (Polling iterval missing)
 
 ## Attributes:
 
