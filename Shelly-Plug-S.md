@@ -2,7 +2,7 @@
 13 / METERING_PLUG
 
 ## Support:
-Partial
+Complete
 
 ## Attributes:
 
