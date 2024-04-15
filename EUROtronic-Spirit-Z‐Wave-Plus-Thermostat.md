@@ -1,6 +1,8 @@
-## Profile: 3006 / RADIATOR_THERMOSTAT
+## Profile:
+3006 / RADIATOR_THERMOSTAT
 
-## Support: Partial
+## Support:
+Partial
 
 ## Attributes:
 
