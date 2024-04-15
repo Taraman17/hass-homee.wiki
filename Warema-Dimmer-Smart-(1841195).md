@@ -2,7 +2,7 @@
 15 / DIMMABLE_SWITCH
 
 ## Support:
-Partial (Polling iterval missing)
+Complete
 
 ## Attributes:
 
