@@ -1,6 +1,7 @@
-## Profile: 13 / METERING_PLUG
+## Profile:
+13 / METERING_PLUG
 
-## Status:
+## Support:
 Partial
 
 ## Attributes:
