@@ -2,7 +2,7 @@
 3006 / RADIATOR_THERMOSTAT
 
 ## Support:
-Partial
+Complete
 
 ## Attributes:
 
