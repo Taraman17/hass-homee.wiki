@@ -18,5 +18,5 @@
 * [Warema Rohrmotor (1465841)](https://github.com/Taraman17/hass-homee/wiki/Warema-Rohrmotor-(1465841))
 * [Warema Rohrmotor (1858600)](https://github.com/Taraman17/hass-homee/wiki/Warema-Rohrmotor-(1858600))
 * [Warema Weather Station Plus](https://github.com/Taraman17/hass-homee/wiki/Warema-Weather-Station-Plus)
-* [Warema WMS Zwischenstecker (Raffstore)](https://github.com/Taraman17/hass-homee/wiki/WAREMA-WMS-Zwischenstecker)
+* [WAREMA WMS Zwischenstecker (Raffstore)](https://github.com/Taraman17/hass-homee/wiki/WAREMA-WMS-Zwischenstecker-(Raffstore))
 * [Xiaomi Mi Light Detection Sensor YTC4043GL](https://github.com/Taraman17/hacs-homee/wiki/Xiaomi-Mi-Light-Detection-Sensor-YTC4043GL)
