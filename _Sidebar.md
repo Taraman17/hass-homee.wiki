@@ -6,6 +6,7 @@
 * [Danfoss RS Raumsensor](https://github.com/Taraman17/hacs-homee/wiki/Danfoss-RS-Raumsensor)
 * [EUROtronic Spirit Z‐Wave Plus Thermostat](https://github.com/Taraman17/hass-homee/wiki/EUROtronic-Spirit-Z%E2%80%90Wave-Plus-Thermostat)
 * [Hörmann HET S 24 BS](https://github.com/Taraman17/hacs-homee/wiki/H%C3%B6rmann-HET---S-24-BS)
+* [Hörmann SupraMatic E4](https://github.com/Taraman17/hass-homee/wiki/H%C3%B6rmann-SupraMatic-E4)
 * [Hoppe SecuSignal](https://github.com/Taraman17/hacs-homee/wiki/Hoppe-SecuSignal)
 * [Hue Light](https://github.com/Taraman17/hacs-homee/wiki/Hue-Light)
 * [IKEA TRÅDFRI LED‐Lampe (E27, dimmbar,-warmes-Tageslicht)](https://github.com/Taraman17/hass-homee/wiki/IKEA-TR%C3%85DFRI-LED%E2%80%90Lampe-(E27,-dimmbar,-warmes-Tageslicht))
