@@ -2,7 +2,7 @@
 2015 / GARAGE_DOOR_IMPULSE_OPERATOR
 
 ## Support:
-No/Partial/Complete
+Partial (Failure Alarm missing)
 
 ## Attributes:
 
