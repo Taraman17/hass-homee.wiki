@@ -4,6 +4,7 @@
 * [Aeotec MultiSensor 6](https://github.com/Taraman17/hass-homee/wiki/Aeotec-MultiSensor-6)
 * [Afriso AVD 20‐D](https://github.com/Taraman17/hass-homee/wiki/Afriso-AVD-20%E2%80%90D)
 * [Danfoss RS Raumsensor](https://github.com/Taraman17/hacs-homee/wiki/Danfoss-RS-Raumsensor)
+* [Eltako Weather Station](https://github.com/Taraman17/hass-homee/wiki/Eltako-Weather-Station)
 * [EUROtronic Spirit Z‐Wave Plus Thermostat](https://github.com/Taraman17/hass-homee/wiki/EUROtronic-Spirit-Z%E2%80%90Wave-Plus-Thermostat)
 * [Hörmann Garagentor‐Antrieb Serie 3](https://github.com/Taraman17/hass-homee/wiki/H%C3%B6rmann-Garagentor%E2%80%90Antrieb-Serie-3)
 * [Hörmann HET S 24 BS](https://github.com/Taraman17/hacs-homee/wiki/H%C3%B6rmann-HET---S-24-BS)
