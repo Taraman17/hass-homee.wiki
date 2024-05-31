@@ -2,7 +2,7 @@
 3013 / WEATHER_STATION
 
 ## Support:
-Partial
+Complete
 
 ## Attributes:
 
