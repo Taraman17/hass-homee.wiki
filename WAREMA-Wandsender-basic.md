@@ -2,7 +2,7 @@
 0041 / REMOTE
 
 ## Support:
-Full
+Complete
 
 ## Attributes:
 
