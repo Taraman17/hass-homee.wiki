@@ -1,5 +1,6 @@
 [Home](https://github.com/Taraman17/hacs-homee/wiki/home)
 * [ABUS Z‐Wave Siren](https://github.com/Taraman17/hacs-homee/wiki/ABUS-Z%E2%80%90Wave-Siren)
+* [AEON Labs ZW062 Garage Door Controller](https://github.com/Taraman17/hass-homee/wiki/AEON-Labs-ZW062-Garage-Door-Controller)
 * [AEON Labs ZW095 Home Energy Meter Gen5](https://github.com/Taraman17/hacs-homee/wiki/AEON-Labs-ZW095-Home-Energy-Meter-Gen5)
 * [Aeotec MultiSensor 6](https://github.com/Taraman17/hass-homee/wiki/Aeotec-MultiSensor-6)
 * [Afriso AVD 20‐D](https://github.com/Taraman17/hass-homee/wiki/Afriso-AVD-20%E2%80%90D)
