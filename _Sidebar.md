@@ -17,7 +17,6 @@
 * [IKEA TRÅDFRI LED‐Lampe (E27, dimmbar,-warmes-Tageslicht)](https://github.com/Taraman17/hass-homee/wiki/IKEA-TR%C3%85DFRI-LED%E2%80%90Lampe-(E27,-dimmbar,-warmes-Tageslicht))
 * [IKEA TRÅDFRI Plug](https://github.com/Taraman17/hass-homee/wiki/IKEA-TR%C3%85DFRI-Plug)
 * [Poly‐control Danalock V3 BTZE](https://github.com/Taraman17/hass-homee/wiki/Poly%E2%80%90control-Danalock-V3-BTZE)
-* [IKEA TRÅDFRI Plug](https://github.com/Taraman17/hacs-homee/wiki/Ikea-Tradfri-Plug)
 * [Shelly Plug S](https://github.com/Taraman17/hacs-homee/wiki/Shelly-Plug-S)
 * [Shelly Switch 2.5 Roller‐Shutter](https://github.com/Taraman17/hacs-homee/wiki/Shelly-Switch-2.5-Roller%E2%80%90Shutter)
 * [Technisat Technihome Z1](https://github.com/Taraman17/hacs-homee/wiki/Technisat-Technihome-Z1)
