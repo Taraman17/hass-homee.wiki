@@ -2,7 +2,7 @@
 1003 / DIMMABLE_COLOR_TEMPERATURE_LIGHT
 
 ## Support:
-No/Partial/Complete
+Partial
 
 ## Attributes:
 
