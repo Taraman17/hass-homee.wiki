@@ -2,47 +2,9 @@
 11 / DIMMABLE_METERING_SWITCH
 
 ## Support:
-No/Partial/Complete
+Partial
 
 ## Attributes:
-
-### Type: ON_OFF = 1
-```js
-{
-    'instance': 1,
-    'minimum': 0,
-    'maximum': 1,
-    'unit': '',
-    'step_value': 1.0,
-    'editable': 1,
-    'type': 1,
-    'data': '',
-    'name': '',
-    'options': {
-        'can_observe': [],
-        'automations': [],
-        'history': {}
-    }
-}
-```
-
-### Type: DIMMING_LEVEL = 2
-```js
-{
-    'instance': 1,
-    'minimum': 0,
-    'maximum': 100,
-    'unit': '%25',
-    'step_value': 1.0,
-    'editable': 1,
-    'type': 2,
-    'data': '',
-    'name': '',
-    'options': {
-        'automations': []
-    }
-}
-```
 
 ### Type: FIRMWARE_REVISION = 44
 ```js
@@ -71,6 +33,99 @@ No/Partial/Complete
     'type': 45,
     'data': '3.05',
     'name': ''
+}
+```
+
+### Type: ON_OFF = 1 / Instance 1
+```js
+{
+    'instance': 1,
+    'minimum': 0,
+    'maximum': 1,
+    'unit': '',
+    'step_value': 1.0,
+    'editable': 1,
+    'type': 1,
+    'data': '',
+    'name': '',
+    'options': {
+        'can_observe': [],
+        'automations': [],
+        'history': {}
+    }
+}
+```
+
+### Type: DIMMING_LEVEL = 2 / Instance 1
+```js
+{
+    'instance': 1,
+    'minimum': 0,
+    'maximum': 100,
+    'unit': '%25',
+    'step_value': 1.0,
+    'editable': 1,
+    'type': 2,
+    'data': '',
+    'name': '',
+    'options': {
+        'automations': []
+    }
+}
+```
+
+### Type: ON_OFF = 1 / Instance 2
+```js
+{
+    'instance': 2,
+    'minimum': 0,
+    'maximum': 1,
+    'unit': '',
+    'step_value': 1.0,
+    'editable': 0,
+    'type': 1,
+    'data': '',
+    'name': '',
+    'options': {
+        'automations': [],
+        'history': {}
+    }
+}
+```
+
+### Type: DIMMING_LEVEL = 2 / Instance 2
+```js
+{
+    'instance': 2,
+    'minimum': 0,
+    'maximum': 100,
+    'unit': '%25',
+    'step_value': 1.0,
+    'editable': 0,
+    'type': 2,
+    'data': '',
+    'name': '',
+    'options': {
+        'automations': []
+    }
+}
+```
+
+### Type: CURRENT_ENERGY_USE = 3
+```js
+{
+    'instance': 0,
+    'minimum': 0,
+    'maximum': 3500,
+    'unit': 'W',
+    'step_value': 1.0,
+    'editable': 0,
+    'type': 3,
+    'data': '',
+    'name': '',
+    'options': {
+        'history': {}
+    }
 }
 ```
 
@@ -123,6 +178,7 @@ No/Partial/Complete
 ```
 
 ### Type: EXTERNAL_BINARY_INPUT = 309
+Child Lock
 ```js
 {
     'instance': 0,
@@ -134,61 +190,6 @@ No/Partial/Complete
     'type': 309,
     'data': '',
     'name': ''
-}
-```
-
-### Type: ON_OFF = 1
-```js
-{
-    'instance': 2,
-    'minimum': 0,
-    'maximum': 1,
-    'unit': '',
-    'step_value': 1.0,
-    'editable': 0,
-    'type': 1,
-    'data': '',
-    'name': '',
-    'options': {
-        'automations': [],
-        'history': {}
-    }
-}
-```
-
-### Type: DIMMING_LEVEL = 2
-```js
-{
-    'instance': 2,
-    'minimum': 0,
-    'maximum': 100,
-    'unit': '%25',
-    'step_value': 1.0,
-    'editable': 0,
-    'type': 2,
-    'data': '',
-    'name': '',
-    'options': {
-        'automations': []
-    }
-}
-```
-
-### Type: CURRENT_ENERGY_USE = 3
-```js
-{
-    'instance': 0,
-    'minimum': 0,
-    'maximum': 3500,
-    'unit': 'W',
-    'step_value': 1.0,
-    'editable': 0,
-    'type': 3,
-    'data': '',
-    'name': '',
-    'options': {
-        'history': {}
-    }
 }
 ```
 
@@ -211,6 +212,25 @@ No/Partial/Complete
 }
 ```
 
+### Type: MALFUNCTION_ALARM = 70
+```js
+{
+    'instance': 0,
+    'minimum': 0,
+    'maximum': 1,
+    'unit': '',
+    'step_value': 1.0,
+    'editable': 0,
+    'type': 70,
+    'data': '',
+    'name': '',
+    'options': {
+        'automations': [],
+        'history': {}
+    }
+}
+```
+
 ### Type: SURGE_ALARM = 138
 ```js
 {
@@ -221,6 +241,44 @@ No/Partial/Complete
     'step_value': 1.0,
     'editable': 0,
     'type': 138,
+    'data': '',
+    'name': '',
+    'options': {
+        'automations': [],
+        'history': {}
+    }
+}
+```
+
+### Type: LOAD_ALARM = 139
+```js
+{
+    'instance': 0,
+    'minimum': 0,
+    'maximum': 1,
+    'unit': '',
+    'step_value': 1.0,
+    'editable': 0,
+    'type': 139,
+    'data': '',
+    'name': '',
+    'options': {
+        'automations': [],
+        'history': {}
+    }
+}
+```
+
+### Type: OVERLOAD_ALARM = 140
+```js
+{
+    'instance': 0,
+    'minimum': 0,
+    'maximum': 1,
+    'unit': '',
+    'step_value': 1.0,
+    'editable': 0,
+    'type': 140,
     'data': '',
     'name': '',
     'options': {
@@ -263,63 +321,6 @@ No/Partial/Complete
     'name': '',
     'options': {
         'automations': [,
-        'history': {}
-    }
-}
-```
-
-### Type: OVERLOAD_ALARM = 140
-```js
-{
-    'instance': 0,
-    'minimum': 0,
-    'maximum': 1,
-    'unit': '',
-    'step_value': 1.0,
-    'editable': 0,
-    'type': 140,
-    'data': '',
-    'name': '',
-    'options': {
-        'automations': [],
-        'history': {}
-    }
-}
-```
-
-### Type: LOAD_ALARM = 139
-```js
-{
-    'instance': 0,
-    'minimum': 0,
-    'maximum': 1,
-    'unit': '',
-    'step_value': 1.0,
-    'editable': 0,
-    'type': 139,
-    'data': '',
-    'name': '',
-    'options': {
-        'automations': [],
-        'history': {}
-    }
-}
-```
-
-### Type: MALFUNCTION_ALARM = 70
-```js
-{
-    'instance': 0,
-    'minimum': 0,
-    'maximum': 1,
-    'unit': '',
-    'step_value': 1.0,
-    'editable': 0,
-    'type': 70,
-    'data': '',
-    'name': '',
-    'options': {
-        'automations': [],
         'history': {}
     }
 }
