@@ -13,6 +13,7 @@
 * [Hörmann SupraMatic E4](https://github.com/Taraman17/hass-homee/wiki/H%C3%B6rmann-SupraMatic-E4)
 * [Hoppe SecuSignal](https://github.com/Taraman17/hacs-homee/wiki/Hoppe-SecuSignal)
 * [Hue Light](https://github.com/Taraman17/hacs-homee/wiki/Hue-Light)
+* [IKEA FLOALT LED‐Lichtpaneel](https://github.com/Taraman17/hass-homee/wiki/IKEA-FLOALT-LED%E2%80%90Lichtpaneel)
 * [IKEA TRÅDFRI LED‐Lampe (E27, dimmbar,-warmes-Tageslicht)](https://github.com/Taraman17/hass-homee/wiki/IKEA-TR%C3%85DFRI-LED%E2%80%90Lampe-(E27,-dimmbar,-warmes-Tageslicht))
 * [Poly‐control Danalock V3 BTZE](https://github.com/Taraman17/hass-homee/wiki/Poly%E2%80%90control-Danalock-V3-BTZE)
 * [IKEA TRÅDFRI Plug](https://github.com/Taraman17/hacs-homee/wiki/Ikea-Tradfri-Plug)
