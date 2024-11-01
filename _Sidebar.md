@@ -8,6 +8,7 @@
 * [Eltako Weather Station](https://github.com/Taraman17/hass-homee/wiki/Eltako-Weather-Station)
 * [EUROtronic Spirit Z‐Wave Plus Thermostat](https://github.com/Taraman17/hass-homee/wiki/EUROtronic-Spirit-Z%E2%80%90Wave-Plus-Thermostat)
 * [Fibaro Dimmer 2](https://github.com/Taraman17/hass-homee/wiki/Fibaro-Dimmer-2)
+* [Fibaro Roller Shutter 2](https://github.com/Taraman17/hass-homee/wiki/Fibaro-Roller-Shutter-2)
 * [Hörmann Garagentor‐Antrieb Serie 3](https://github.com/Taraman17/hass-homee/wiki/H%C3%B6rmann-Garagentor%E2%80%90Antrieb-Serie-3)
 * [Hörmann HET S 24 BS](https://github.com/Taraman17/hacs-homee/wiki/H%C3%B6rmann-HET---S-24-BS)
 * [Hörmann SupraMatic E4](https://github.com/Taraman17/hass-homee/wiki/H%C3%B6rmann-SupraMatic-E4)
