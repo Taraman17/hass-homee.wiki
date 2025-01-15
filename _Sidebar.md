@@ -4,6 +4,8 @@
 * [AEON Labs ZW095 Home Energy Meter Gen5](https://github.com/Taraman17/hacs-homee/wiki/AEON-Labs-ZW095-Home-Energy-Meter-Gen5)
 * [Aeotec MultiSensor 6](https://github.com/Taraman17/hass-homee/wiki/Aeotec-MultiSensor-6)
 * [Afriso AVD 20‐D](https://github.com/Taraman17/hass-homee/wiki/Afriso-AVD-20%E2%80%90D)
+* [AFRISO Innenraumsirene AIS 10](https://github.com/Taraman17/hass-homee/wiki/AFRISO-Innenraumsirene-AIS-10)
+* [AFRISO Tankinhaltsanzeiger DTA 20](https://github.com/Taraman17/hass-homee/wiki/AFRISO-Tankinhaltsanzeiger-DTA-20)
 * [Danfoss RS Raumsensor](https://github.com/Taraman17/hacs-homee/wiki/Danfoss-RS-Raumsensor)
 * [Eltako Stromstoß‐Schaltrelais FSR61NP](https://github.com/Taraman17/hass-homee/wiki/Eltako-Stromsto%C3%9F%E2%80%90Schaltrelais-FSR61NP)
 * [Eltako Weather Station](https://github.com/Taraman17/hass-homee/wiki/Eltako-Weather-Station)
