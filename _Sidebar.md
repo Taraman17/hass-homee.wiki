@@ -21,6 +21,7 @@
 * [IKEA FLOALT LED‐Lichtpaneel](https://github.com/Taraman17/hass-homee/wiki/IKEA-FLOALT-LED%E2%80%90Lichtpaneel)
 * [IKEA TRÅDFRI LED‐Lampe (E27, dimmbar,-warmes-Tageslicht)](https://github.com/Taraman17/hass-homee/wiki/IKEA-TR%C3%85DFRI-LED%E2%80%90Lampe-(E27,-dimmbar,-warmes-Tageslicht))
 * [IKEA TRÅDFRI Plug](https://github.com/Taraman17/hass-homee/wiki/IKEA-TR%C3%85DFRI-Plug)
+* [Lunos Ventilation](https://github.com/Taraman17/hass-homee/wiki/Lunos-Ventilation)
 * [Paul Neuhaus Q‐Leuchten RGBW](https://github.com/Taraman17/hass-homee/wiki/Paul-Neuhaus-Q%E2%80%90Leuchten-RGBW)
 * [Poly‐control Danalock V3 BTZE](https://github.com/Taraman17/hass-homee/wiki/Poly%E2%80%90control-Danalock-V3-BTZE)
 * [Shelly Plug S](https://github.com/Taraman17/hacs-homee/wiki/Shelly-Plug-S)
