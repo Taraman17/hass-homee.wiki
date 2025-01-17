@@ -7,6 +7,7 @@
 * [AFRISO Innenraumsirene AIS 10](https://github.com/Taraman17/hass-homee/wiki/AFRISO-Innenraumsirene-AIS-10)
 * [AFRISO Tankinhaltsanzeiger DTA 20](https://github.com/Taraman17/hass-homee/wiki/AFRISO-Tankinhaltsanzeiger-DTA-20)
 * [Danfoss RS Raumsensor](https://github.com/Taraman17/hacs-homee/wiki/Danfoss-RS-Raumsensor)
+* [Eltako RS485‐Bus‐Aktor Universal‐Dimmschalter FUd14](https://github.com/Taraman17/hass-homee/wiki/Eltako-RS485%E2%80%90Bus%E2%80%90Aktor-Universal%E2%80%90Dimmschalter-FUD14)
 * [Eltako Stromstoß‐Schaltrelais FSR61NP](https://github.com/Taraman17/hass-homee/wiki/Eltako-Stromsto%C3%9F%E2%80%90Schaltrelais-FSR61NP)
 * [Eltako Weather Station](https://github.com/Taraman17/hass-homee/wiki/Eltako-Weather-Station)
 * [EUROtronic Spirit Z‐Wave Plus Thermostat](https://github.com/Taraman17/hass-homee/wiki/EUROtronic-Spirit-Z%E2%80%90Wave-Plus-Thermostat)
