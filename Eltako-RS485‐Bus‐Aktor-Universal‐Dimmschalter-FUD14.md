@@ -2,7 +2,7 @@
 15 / DIMMABLE_SWITCH
 
 ## Support:
-No
+Full
 
 ## Attributes:
 
