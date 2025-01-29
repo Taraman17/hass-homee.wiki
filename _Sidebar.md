@@ -15,6 +15,7 @@
 * [Fibaro Dimmer 2](https://github.com/Taraman17/hass-homee/wiki/Fibaro-Dimmer-2)
 * [Fibaro Motion Sensor](https://github.com/Taraman17/hass-homee/wiki/Fibaro-Motion-Sensor)
 * [Fibaro Roller Shutter 2](https://github.com/Taraman17/hass-homee/wiki/Fibaro-Roller-Shutter-2)
+* [Fibaro Wall Plug](https://github.com/Taraman17/hass-homee/wiki/Fibaro-Wall-Plug)
 * [Hörmann Garagentor‐Antrieb Serie 3](https://github.com/Taraman17/hass-homee/wiki/H%C3%B6rmann-Garagentor%E2%80%90Antrieb-Serie-3)
 * [Hörmann HET S 24 BS](https://github.com/Taraman17/hacs-homee/wiki/H%C3%B6rmann-HET---S-24-BS)
 * [Hörmann SupraMatic E4](https://github.com/Taraman17/hass-homee/wiki/H%C3%B6rmann-SupraMatic-E4)
