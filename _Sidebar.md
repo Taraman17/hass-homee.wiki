@@ -28,6 +28,7 @@
 * [Lunos Ventilation](https://github.com/Taraman17/hass-homee/wiki/Lunos-Ventilation)
 * [Paul Neuhaus Q‐Leuchten RGBW](https://github.com/Taraman17/hass-homee/wiki/Paul-Neuhaus-Q%E2%80%90Leuchten-RGBW)
 * [Poly‐control Danalock V3 BTZE](https://github.com/Taraman17/hass-homee/wiki/Poly%E2%80%90control-Danalock-V3-BTZE)
+* [Shelly 1](https://github.com/Taraman17/hass-homee/wiki/Shelly-1)
 * [Shelly Plug S](https://github.com/Taraman17/hacs-homee/wiki/Shelly-Plug-S)
 * [Shelly Switch 2.5 Roller‐Shutter](https://github.com/Taraman17/hacs-homee/wiki/Shelly-Switch-2.5-Roller%E2%80%90Shutter)
 * [Technisat Technihome Z1](https://github.com/Taraman17/hacs-homee/wiki/Technisat-Technihome-Z1)
