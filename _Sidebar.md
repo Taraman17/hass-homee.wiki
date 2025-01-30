@@ -18,6 +18,7 @@
 * [Fibaro Wall Plug](https://github.com/Taraman17/hass-homee/wiki/Fibaro-Wall-Plug)
 * [Hörmann Garagentor‐Antrieb Serie 3](https://github.com/Taraman17/hass-homee/wiki/H%C3%B6rmann-Garagentor%E2%80%90Antrieb-Serie-3)
 * [Hörmann HET S 24 BS](https://github.com/Taraman17/hacs-homee/wiki/H%C3%B6rmann-HET---S-24-BS)
+* [Hörmann RotaMatic 2](https://github.com/Taraman17/hass-homee/wiki/H%C3%B6rmann-RotaMatic-2)
 * [Hörmann SupraMatic E4](https://github.com/Taraman17/hass-homee/wiki/H%C3%B6rmann-SupraMatic-E4)
 * [Hoppe SecuSignal](https://github.com/Taraman17/hacs-homee/wiki/Hoppe-SecuSignal)
 * [Hue Light](https://github.com/Taraman17/hacs-homee/wiki/Hue-Light)
