@@ -2,7 +2,7 @@
 3019 / VENTILATION_CONTROL
 
 ## Support:
-No
+Partial
 
 ## Attributes:
 
