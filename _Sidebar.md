@@ -28,6 +28,7 @@
 * [Jung EnOcean Switch](https://github.com/Taraman17/hass-homee/wiki/Jung-EnOcean-Switch)
 * [Lunos Ventilation](https://github.com/Taraman17/hass-homee/wiki/Lunos-Ventilation)
 * [Paul Neuhaus Q‐Leuchten RGBW](https://github.com/Taraman17/hass-homee/wiki/Paul-Neuhaus-Q%E2%80%90Leuchten-RGBW)
+* [Philio Window Sensor PST02‐C](https://github.com/Taraman17/hass-homee/wiki/Philio-Window-Sensor-PST02%E2%80%90C)
 * [Poly‐control Danalock V3 BTZE](https://github.com/Taraman17/hass-homee/wiki/Poly%E2%80%90control-Danalock-V3-BTZE)
 * [Shelly 1](https://github.com/Taraman17/hass-homee/wiki/Shelly-1)
 * [Shelly Plug S](https://github.com/Taraman17/hacs-homee/wiki/Shelly-Plug-S)
