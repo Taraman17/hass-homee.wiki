@@ -36,6 +36,7 @@
 * [Shelly Plug S](https://github.com/Taraman17/hacs-homee/wiki/Shelly-Plug-S)
 * [Shelly Switch 2.5 Roller‐Shutter](https://github.com/Taraman17/hacs-homee/wiki/Shelly-Switch-2.5-Roller%E2%80%90Shutter)
 * [Technisat Technihome Z1](https://github.com/Taraman17/hacs-homee/wiki/Technisat-Technihome-Z1)
+* [ThermoFloor AS Heatit Thermostat TF 056](https://github.com/Taraman17/hass-homee/wiki/ThermoFloor-AS-Heatit-Thermostat-TF-056)
 * [Warema Dimmer Smart](https://github.com/Taraman17/hass-homee/wiki/WAREMA-Dimmer-Smart)
 * [Warema Rohrmotor](https://github.com/Taraman17/hass-homee/wiki/Warema-Rohrmotor)
 * [WAREMA Wandsender basic](https://github.com/Taraman17/hass-homee/wiki/WAREMA-Wandsender-basic)
