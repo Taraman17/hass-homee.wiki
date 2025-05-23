@@ -2,7 +2,7 @@
 3003 / WIFI_RADIATOR_THERMOSTAT
 
 ## Support:
-Partial
+Complete
 
 ## Attributes:
 
