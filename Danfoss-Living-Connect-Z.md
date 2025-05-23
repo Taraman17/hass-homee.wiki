@@ -84,7 +84,7 @@ Complete
 }
 ```
 
-### Type: ATTRIBUTE_TEXT = 0
+### Type: TARGET_TEMPERATURE = 6
 ```js
 {
     'instance': 0,
