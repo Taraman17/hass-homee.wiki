@@ -51,13 +51,6 @@ The common ones are:
     'changed_by': 1,
     'changed_by_id': 0,
     'based_on': 1,
-    'options': {
-        'history': {
-            'day': 35,
-            'week': 5,
-            'month': 1,
-        }
-    }
 }
 ```
 These are omitted in the Device pages, because every attribute has them and hence we can assume they are present. Also they are set by homee and therefore read only.  
