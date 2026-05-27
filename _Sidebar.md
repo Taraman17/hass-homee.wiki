@@ -9,6 +9,7 @@
 * [Danfoss LC13 Thermostat](https://github.com/Taraman17/hass-homee/wiki/Danfoss-LC13-Thermostat)
 * [Danfoss Living Connect Z](https://github.com/Taraman17/hass-homee/wiki/Danfoss-Living-Connect-Z)
 * [Danfoss RS Raumsensor](https://github.com/Taraman17/hacs-homee/wiki/Danfoss-RS-Raumsensor)
+* [Eltako RS485 Bus Aktor 4 Kanal Stromstoß Schaltrelais FSR14 4x ‐ Kanal X](https://github.com/Taraman17/hass-homee/wiki/Eltako-RS485-Bus-Aktor-4-Kanal-Stromsto%C3%9F-Schaltrelais-FSR14-4x-%E2%80%90-Kanal-X)
 * [Eltako RS485‐Bus‐Aktor Universal‐Dimmschalter FUD14](https://github.com/Taraman17/hass-homee/wiki/Eltako-RS485%E2%80%90Bus%E2%80%90Aktor-Universal%E2%80%90Dimmschalter-FUD14)
 * [Eltako Stromstoß‐Schaltrelais FSR61NP](https://github.com/Taraman17/hass-homee/wiki/Eltako-Stromsto%C3%9F%E2%80%90Schaltrelais-FSR61NP)
 * [Eltako Weather Station](https://github.com/Taraman17/hass-homee/wiki/Eltako-Weather-Station)
