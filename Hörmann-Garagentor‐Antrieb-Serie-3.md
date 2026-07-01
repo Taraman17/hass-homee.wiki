@@ -76,7 +76,7 @@ Partial (Failure Alarm missing)
 }
 ```
 
-```### Type: POLLING_INTERVAL = 88
+### Type: POLLING_INTERVAL = 88
 ```js
 {
     'instance': 0,
